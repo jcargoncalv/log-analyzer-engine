@@ -1,0 +1,29 @@
+{
+  "summary": {
+    "total_events": 7,
+    "events_by_type": {
+      "user_login": 1,
+      "db_connection_failed": 2,
+      "high_memory": 1,
+      "job_start": 1,
+      "api_timeout": 1,
+      "user_logout": 1
+    },
+    "levels": {
+      "INFO": 3,
+      "ERROR": 3,
+      "WARNING": 1
+    },
+    "latency": {
+      "avg_latency_estimate": 0.5
+    }
+  },
+  "anomalies": {
+    "error_spikes": [
+      {
+        "timestamp": "2026-03-27 10:16:00",
+        "count": 2
+      }
+    ]
+  }
+}

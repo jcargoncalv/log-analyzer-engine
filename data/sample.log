@@ -1,0 +1,7 @@
+2026-03-27 10:15:32 INFO user_login user_id=123
+2026-03-27 10:16:10 ERROR db_connection_failed retry=1
+2026-03-27 10:16:12 ERROR db_connection_failed retry=2
+2026-03-27 10:17:05 WARNING high_memory usage=85%
+2026-03-27 10:18:22 INFO job_start job_id=backup_01
+2026-03-27 10:18:45 ERROR api_timeout
+2026-03-27 10:19:01 INFO user_logout user_id=123
