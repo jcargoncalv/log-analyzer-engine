@@ -1,4 +1,37 @@
+# Byte-compiled / cache
 __pycache__/
-*.pyc
-.venv/
-.env
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+.envrc/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Output / generated files
+output/*
+
+# Keep only example JSON file
+!output/.gitkeep
+
+# IDEs
+.vscode/
+.idea/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Coverage / testing
+.coverage
+htmlcov/
+.pytest_cache/
